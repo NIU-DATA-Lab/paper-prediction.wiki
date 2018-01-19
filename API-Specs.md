@@ -17,7 +17,9 @@ Response: json
     "policy": {
         "prediction": bool,
         "confidence": float,
-        "similarity_score": float
     } 
+    "public understanding" : {
+        "similarity_score": float,
+    }
 }
 ```
