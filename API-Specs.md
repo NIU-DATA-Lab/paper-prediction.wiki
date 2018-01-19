@@ -18,7 +18,7 @@ Response: json
         "prediction": bool,
         "confidence": float,
     } 
-    "public understanding" : {
+    "public understanding": {
         "similarity_score": float,
     }
 }
