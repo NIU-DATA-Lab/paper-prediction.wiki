@@ -7,6 +7,7 @@ Since predicting may take some time depending on the model we choose, etc, the c
 
 Response:
 `202 Accepted`
+
 `Location: /api/v1/predict/ID`
 
 ## GET /api/v2/predict/ID
