@@ -10,7 +10,7 @@ Response:
 
 `Location: /api/v1/predict/ID`
 
-## GET /api/v2/predict/ID
+## GET /api/v1/predict/ID
 Response: json
 ```json
 {
